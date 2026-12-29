@@ -189,6 +189,11 @@
     return `<div class="alert warning"><b>⚠ Unofficial guide</b>${esc(C.notice)}</div>
       <div class="alert info">${tx(C.splash.note)}</div>
       <p><b>Source:</b> ${esc(j.manual)}. Every screen cites the manual page it comes from, using the page numbers printed at the bottom of each manual page.</p>
+      <h3>Credits and copyright</h3>
+      <p>This independent guide was designed and built by Paul Lindner with AI assistance.</p>
+      <p>© 2026 Paul Lindner. All rights reserved in the original human-authored portions of this app, including eligible original text, code, and creative selection and arrangement. No copyright is claimed in purely AI-generated material, public-domain works, or materials owned by others.</p>
+      <p>Any rights in the Election Judge Manual – Policies and Procedures remain with their owners. This guide quotes, summarizes, and adapts that manual. Its use here does not imply affiliation with or endorsement by DuPage County or the DuPage County Clerk Election Division.</p>
+      <p>Product and program names mentioned in this guide, including Poll Pad and Verity, are used only to identify the equipment or programs described in the manual. Any trademarks belong to their respective owners, who have not endorsed this guide.</p>
       <p><b>Election type:</b> ${esc(j.electionType)} — no party selection (primary-only steps are hidden).</p>
       <p><b>Privacy:</b> works fully offline; no accounts, analytics, location or network calls. Checklist check-offs are saved only on this device and can be reset. The app never holds codes, seal numbers, key locations, or voter/judge names.</p>
       <h3>Not covered</h3><ul>${C.flags.excluded.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
